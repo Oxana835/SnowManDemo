@@ -358,7 +358,7 @@ function go(i){
 }
 document.getElementById('prev').onclick=()=>go(cur-1);
 document.getElementById('next').onclick=()=>go(cur+1);
-document.getElementById('themeToggle').onclick=()=>location.href='snowman-demoday.html'+location.hash;
+document.getElementById('themeToggle').onclick=()=>location.href='index.html'+location.hash;
 const fs=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
 document.getElementById('fs').onclick=fs;
 addEventListener('keydown',e=>{
